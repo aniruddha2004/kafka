@@ -13,10 +13,15 @@ env/
 
 # Data / volumes
 postgres-data/
-distributed-order-processing/postgres-data/
+01-distributed-order-processing/postgres-data/
+
+# Stream-processing local state (RocksDB etc.)
+state/
+02-order-streaming-platform/state/
 
 # OS / editor
 .DS_Store
 .idea/
 .vscode/
 *.swp
+*Zone.Identifier
